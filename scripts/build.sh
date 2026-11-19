@@ -4,7 +4,7 @@
 set -euo pipefail
 
 SITE=_site
-mkdir -p "$SITE/resume" "$SITE/projects" "$SITE/worklog" "$SITE/assets"
+mkdir -p "$SITE/resume" "$SITE/projects" "$SITE/worklog" "$SITE/learning" "$SITE/assets"
 cp -r assets/* "$SITE/assets/" 2>/dev/null || true
 
 # ---- Convert one markdown file to HTML + PDF ----
@@ -23,12 +23,13 @@ convert_one() {
   local tmp=/tmp/${base}_nohead.md
   sed '1{/^# /d;}' "$src" > "$tmp"
 
-  # HTML with CSS embedded (works regardless of serve path)
+  # HTML with CSS embedded + Open Graph meta tags for LinkedIn / WhatsApp / Twitter previews
   pandoc "$tmp" \
     --from=gfm --to=html5 --standalone \
     --metadata=title:"$title" \
     --metadata=lang:en \
     --css=assets/style.css --embed-resources \
+    --include-in-header=assets/og-head.html \
     -o "$out_dir/${base}.html"
 
   # PDF via pandoc + weasyprint (one-shot — pandoc orchestrates)
@@ -56,6 +57,12 @@ echo "== Worklog =="
 for f in worklog/*.md; do
   [ -e "$f" ] || continue
   convert_one "$f" "$SITE/worklog"
+done
+
+echo "== Learning =="
+for f in learning/*.md; do
+  [ -e "$f" ] || continue
+  convert_one "$f" "$SITE/learning"
 done
 
 echo "== Landing =="

@@ -4,7 +4,7 @@
 
 📍 Hyderabad, India · 📞 +91 6379916120 · ✉ [elayarasanram90@gmail.com](mailto:elayarasanram90@gmail.com) · 💻 [github.com/EA000123](https://github.com/EA000123)
 
-**[📥 Download Resume (PDF)](resume/resume.pdf)** · **[Project case studies](#signature-projects)** · **[Work log](worklog/2026-10-07-hypergrid-v7-snapshot.html)**
+**[📥 Download Resume (PDF)](resume/resume.pdf)** · **[Project case studies](#signature-projects)** · **[AWS Learning (65% complete)](learning/aws-roadmap.html)** · **[Work log](worklog/2026-10-07-hypergrid-v7-snapshot.html)**
 
 ---
 
@@ -116,6 +116,8 @@ Projects: WABCO F15 Assembly Line (14 stations, Beckhoff CX5020/CX9001 + AX-5000
 - **Vendor training completed:** Siemens TIA Portal, Mitsubishi GX Works3, Beckhoff TwinCAT
 
 Self-directed **Senior IIoT Architect 12-module roadmap** in progress — reference architecture, OPC UA / Sparkplug B, connectivity & networking, MQTT depth, edge computing, cloud IoT platforms, time-series analytics, AI/ML & digital twins, OT security, architecture patterns at scale, Industry 4.0 use cases, FinOps / architect mindset. Modules 01–03 completed with ADR-level write-ups mapped to live customer projects.
+
+**AWS CLF-C02 preparation (~65% foundation complete):** Phases 0–6 finished with hands-on console practice — Account/IAM/EC2/S3/VPC/DynamoDB — plus a **full MQTT → IoT Core → Rules Engine → DynamoDB pipeline live and verified**. Next: Lambda, SNS, API Gateway. [See the full AWS roadmap](learning/aws-roadmap.html).
 
 ---
 

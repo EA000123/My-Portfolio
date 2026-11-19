@@ -138,10 +138,12 @@ Projects: WABCO F15 Assembly Line (14 stations, Beckhoff CX5020/CX9001 + AX-5000
 
 ## Certifications & Learning
 
-- **AWS Certified Cloud Practitioner (CLF-C02)** — in preparation
-- **AWS Certified Solutions Architect – Associate (SAA-C03)** — in preparation
+- **AWS Certified Cloud Practitioner (CLF-C02)** — in preparation (**~65% foundation complete**, hands-on)
+- **AWS Certified Solutions Architect – Associate (SAA-C03)** — next after CLF-C02
 - **ISA/IEC 62443 Cybersecurity Fundamentals** — self-study / planned
 - **Vendor training completed:** Siemens TIA Portal, Mitsubishi GX Works3, Beckhoff TwinCAT
+
+**AWS CLF-C02 progress (hands-on console practice):** Foundations · IAM · EC2 · S3 · VPC · DynamoDB · AWS IoT Core — including a **full MQTT → IoT Core → Rules Engine → DynamoDB pipeline live and verified end-to-end**, with CloudWatch debugging and a resolved timestamp-type-mismatch incident. Next: Lambda, SNS, SQS, API Gateway, EventBridge. Full roadmap on portfolio.
 
 **Self-directed learning program (in progress):** Senior IIoT Architect 12-module roadmap covering reference architecture, OPC UA / Sparkplug B, connectivity & networking, MQTT depth, edge computing, cloud IoT platforms, time-series analytics, AI/ML & digital twins, OT security, architecture patterns at scale, Industry 4.0 use cases, and FinOps / architect mindset. Modules 01–03 completed with ADR-level write-ups mapped to live customer projects.
 
