@@ -98,8 +98,6 @@ LoRaWAN deployment on IN865 band with air-quality (ES-204) and dual-probe T&H / 
 
 ---
 
-<div class="page-break"></div>
-
 ## Professional Experience
 
 ### Elogic Engineering Services Pvt Ltd (eLT Edge), Hyderabad
