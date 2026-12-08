@@ -118,12 +118,26 @@ Architecting and delivering end-to-end Industrial IoT solutions for manufacturin
 
 Deputed to Suzhou Lingchen — China-based manufacturer of industrial PCs, motion-axis cards, network cards, IO modules, and PLC products (Lingchen, TOKK, XJC brands). International product training (Suzhou HQ), technical project execution, and customer technical assistance for the India market.
 
+- Hands-on with the Lingchen PLC range on CODESYS V3.5 (IEC 61131-3): **LC1000** (compact, 4–32-axis EtherCAT, 127 slaves), **LC1200** (dual-core 1 GHz, 8–32-axis EtherCAT, G-code CNC interpolation, electronic gearing / cam), **LC1500** (ARM + FPGA, 4–32-axis EtherCAT, EtherNet/IP, OPC UA, Modbus TCP/RTU) and **LC1800** (PC-based controller on Intel Celeron J6413, 1.8 GHz, 128 GB SSD).
+- EtherCAT motion and I/O integration: servo drives, LC1100 remote EtherCAT I/O and LD-series expansion modules, multi-axis synchronisation and motion-curve tuning.
+- Industrial PC (IPC) solutions with a Lingchen EtherCAT master card on PCI / PCIe — up to 32 axes with cycle times down to 125–250 µs — programmed in **C# (.NET)** using the card's motion-control library and debugged with the Motion Assistant utility.
+- Selected the right platform per application (PLC vs IPC + motion card), supported customer commissioning, and trained engineers on the product range.
+
 Key engagements: Salcomp (Langkun Machine), Motherson (replacement project with full technical handover + PO), ASM Technologies, Indo MIM, NEST Company, Avantra Automation, Siebener Automation, Ethernal Automation, SFL Hosur, Renovus Vision Automation, Mekhos Technology.
 
 ### Gyptechin Engineering Pvt Ltd, Kurinjipadi, Cuddalore
 **Senior Project Engineer** · Feb 2022 – Feb 2025
 
 Gypsum-board and building-material machine manufacturing. Designed and developed PLC and HMI control systems for full production-line equipment, translating customer requirements into machine specifications. Led FAT, on-site commissioning, and AMC support across multiple customer plants.
+
+Gypsum-board production-line process covered (from raw material to finished board):
+
+- **Raw-material feed and slurry mixing** — dosing of calcined gypsum (stucco), water and additives, with mixer control and recipe-based feed rates.
+- **Board forming** — slurry deposition between top and bottom paper liners, forming-station speed and thickness control.
+- **Setting and cutting** — conveyor-line synchronisation and knife cutting to length once the board sets.
+- **Drying** — multi-zone dryer / kiln temperature and conveyor-speed control for moisture removal.
+- **Trimming, stacking and handling** — board transfer, accumulation and stacking sequences with interlocks and safety logic.
+- Delivered PLC logic, HMI screens, alarm handling and recipe management for each stage, validated at FAT and on site.
 
 ### 369Trokut Automation Pvt Ltd, Ondipudur, Coimbatore
 **Senior Project Engineer (Technical Consultant)** · Mar 2020 – Jan 2022
