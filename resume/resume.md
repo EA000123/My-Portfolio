@@ -2,7 +2,7 @@
 
 **Senior IIoT Solutions Architect · Industrial Automation · Multi-Tenant Platform Delivery · 11+ Years**
 
-Hyderabad, India · +91 6379916120 · [elayarasanram90@gmail.com](mailto:elayarasanram90@gmail.com) · [github.com/EA000123](https://github.com/EA000123)
+Hyderabad, India · +91 6379916120 · [elayarasanram90@gmail.com](mailto:elayarasanram90@gmail.com) · [github.com/EA000123](https://github.com/EA000123) · [linkedin.com/in/elayarasan-ramalingam](https://www.linkedin.com/in/elayarasan-ramalingam)
 
 ---
 
@@ -12,6 +12,8 @@ Senior IIoT Solutions Architect with 11+ years spanning deep PLC / HMI programmi
 
 Architect of the Client → Deployment → Gateway namespace, the 3-topic MQTT pattern (data / event / command) with bidirectional control, calculation-type taxonomies (BOOLEAN / INSTANTANEOUS / CUMULATIVE) that model both discrete and continuous manufacturing on a single platform, and the SETPOINT ↔ ACTUAL process-control pairing used in textile finishing.
 
+**Hands-on AWS builder:** designed and ran a live PLC-to-cloud pipeline (MQTT/TLS → IoT Core → DynamoDB → Lambda) with CloudWatch alarms, SNS alerting, CloudTrail auditing and security hardening (MFA, least-privilege IAM, KMS, Access Analyzer), documented on [GitHub](https://github.com/EA000123/aws-iot-live-pipeline).
+
 Deep multi-vendor PLC fluency across Mitsubishi, Beckhoff, Siemens, ABB (CoDeSys), Schneider, Delta, Lingchen, Inovance, Allen-Bradley, plus Fanuc CNC via FOCAS. Full lifecycle from requirements and FAT to on-site commissioning, operator training, and post-deployment support. Pursuing AWS Solutions Architect – Associate (SAA-C03) and ISA/IEC 62443 for Senior IIoT Solutions Architect roles across India, Germany and the Gulf.
 
 ---
@@ -20,11 +22,11 @@ Deep multi-vendor PLC fluency across Mitsubishi, Beckhoff, Siemens, ABB (CoDeSys
 
 **IIoT Platforms & Architecture:** HyperGrid multi-tenant platform, FAQTIS onboarding console, multi-tenant Client → Deployment → Gateway namespace, 3-topic MQTT hierarchy (data / event / sub) with bidirectional commands, land-and-expand pattern, device-presence monitoring, categorised downtime capture, ISA-95-style machine/process separation.
 
-**Cloud & Edge:** AWS IoT Core (Things, X.509 PKI, per-Thing policies, CloudWatch AWSIotLogsV2), MQTT over TLS 8883, LoRaWAN with ChirpStack on IN865, Node-RED flows, edge gateway integration (PUSR USR-M300, PUSR N725, BLIIoT BL190, eLT Edge / FAQTIS gateways).
+**Cloud & Edge (AWS):** IoT Core (Things, X.509 PKI, per-Thing policies, Rules Engine), Lambda, DynamoDB, SNS / SQS, S3 + Athena data lake, CloudWatch (alarms, dashboards, logs), CloudTrail, IAM / KMS / Access Analyzer, VPC fundamentals, EC2; MQTT over TLS 8883, LoRaWAN with ChirpStack on IN865, Node-RED flows, edge gateway integration (PUSR USR-M300, PUSR N725, BLIIoT BL190, eLT Edge / FAQTIS gateways).
 
 **PLC / PAC Platforms:** Mitsubishi (FX-3U, FX5U, Q-series, L02P, Q04UDV), Beckhoff (CX5020, CX5121, CX8020, CX8090, CX9001, CX9020, CP6706, CP6907), Siemens (S7-1200, S7-1500 with TIA Portal, SINAMICS G120), ABB PM581 (CoDeSys), Schneider, Delta (DTB9696), Lingchen (LC1000/1200/1500/1800), Inovance, Allen-Bradley (5069-L320ER), Fanuc CNC (FOCAS, Mazak VCN 530c integration).
 
-**Programming:** Ladder Logic, Structured Text, Function Block Diagram (IEC 61131-3).
+**Programming:** Ladder Logic, Structured Text, Function Block Diagram (IEC 61131-3); Python (AWS Lambda).
 
 **Engineering Tools:** TIA Portal, GX Works3, MR Configurator2, CoDeSys V2.3, TwinCAT 2/3, PanelView Plus 7, GT Designer, EPlan.
 
@@ -32,7 +34,7 @@ Deep multi-vendor PLC fluency across Mitsubishi, Beckhoff, Siemens, ABB (CoDeSys
 
 **Process Control & Field:** Servo drive and motor integration (AX-5000, SINAMICS, Schneider, Yaskawa, D700), VFD configuration (Danfoss VLT), industrial sensors (Banner, P+F, CONTRINEX, WENGLOR), load cells (GEFRAN, SYSCOM), pneumatic systems (SMC), panel design and FAT.
 
-**Architect Craft:** Multi-tenant platform design, X.509 PKI lifecycle, device provisioning standards, HLD/LLD documentation, trade-off analysis, Architecture Decision Records (ADRs), customer-facing presales, junior-engineer mentoring.
+**Architect Craft:** Multi-tenant platform design, X.509 PKI lifecycle, device provisioning standards, HLD/LLD documentation, trade-off analysis, Architecture Decision Records (ADRs), AWS Well-Architected review, customer-facing presales, junior-engineer mentoring.
 
 **Languages:** English (Proficient), Tamil (Proficient).
 
@@ -80,6 +82,19 @@ Turnkey multi-site IIoT rollout for Standard Glass delivered on the customer's o
 ### Atomsenses — LoRaWAN Sensor Network (IN865)
 
 LoRaWAN deployment on IN865 band with air-quality (ES-204) and dual-probe T&H / toilet-gas (AS-109) sensors on an eLT Edge gateway. Diagnosed a gateway HTTP/1.0-vs-HTTPS transport mismatch that was silently dropping data, decoded proprietary sensor payloads, and stabilised the data flow into ChirpStack.
+
+---
+
+## Cloud Projects (Personal, Hands-on)
+
+### AWS IoT Live Pipeline — PLC Machine → AWS IoT Core → DynamoDB → Live Dashboard
+*Nov – Dec 2026 · [github.com/EA000123/aws-iot-live-pipeline](https://github.com/EA000123/aws-iot-live-pipeline)*
+
+- Built an end-to-end pipeline on the AWS Free plan: real PLC/HMI demo rig → PUSR USR-M300 (Node-RED) → MQTT over TLS 8883 → IoT Core → Rules Engine → DynamoDB → Lambda-served live dashboard; ~8,640 messages/day at near-zero cost.
+- Implemented device identity with X.509 certificates and least-privilege per-Thing IoT policies; Lambda role limited to `dynamodb:Query` on a single table.
+- Added a hot/cold data path (DynamoDB + S3 data lake queried with Athena) and event alerting (IoT Rule → Lambda → SNS → Email + SQS fan-out).
+- Operations: CloudWatch alarm on queue backlog → separate ops SNS topic, CloudWatch dashboard, CloudTrail audit of console actions.
+- Security hardening: MFA on all admin identities, no long-lived access keys, S3 Block Public Access, public endpoint removed after demo, IAM Access Analyzer (0 external-access findings), encryption at rest, Well-Architected review.
 
 ---
 
@@ -138,12 +153,12 @@ Projects: WABCO F15 Assembly Line (14 stations, Beckhoff CX5020/CX9001 + AX-5000
 
 ## Certifications & Learning
 
-- **AWS Certified Cloud Practitioner (CLF-C02)** — in preparation (**~65% foundation complete**, hands-on)
-- **AWS Certified Solutions Architect – Associate (SAA-C03)** — next after CLF-C02
+- **AWS Certified Cloud Practitioner (CLF-C02)** — in preparation
+- **AWS Certified Solutions Architect – Associate (SAA-C03)** — in preparation
 - **ISA/IEC 62443 Cybersecurity Fundamentals** — self-study / planned
 - **Vendor training completed:** Siemens TIA Portal, Mitsubishi GX Works3, Beckhoff TwinCAT
 
-**AWS CLF-C02 progress (hands-on console practice):** Foundations · IAM · EC2 · S3 · VPC · DynamoDB · AWS IoT Core — including a **full MQTT → IoT Core → Rules Engine → DynamoDB pipeline live and verified end-to-end**, with CloudWatch debugging and a resolved timestamp-type-mismatch incident. Next: Lambda, SNS, SQS, API Gateway, EventBridge. Full roadmap on portfolio.
+**AWS hands-on programme (completed):** Foundations · IAM (MFA, least privilege) · EC2 · S3 · VPC · DynamoDB · AWS IoT Core · SNS / SQS / Lambda · S3 data lake + Athena · live PLC-to-cloud pipeline · CloudWatch alarms & dashboards · CloudTrail · KMS / Access Analyzer · Well-Architected Framework. Full roadmap and study notes on portfolio.
 
 **Self-directed learning program (in progress):** Senior IIoT Architect 12-module roadmap covering reference architecture, OPC UA / Sparkplug B, connectivity & networking, MQTT depth, edge computing, cloud IoT platforms, time-series analytics, AI/ML & digital twins, OT security, architecture patterns at scale, Industry 4.0 use cases, and FinOps / architect mindset. Modules 01–03 completed with ADR-level write-ups mapped to live customer projects.
 
